@@ -27,3 +27,14 @@ Yêu cầu: Docker Desktop.
 
 ## Công nghệ
 MongoDB 7, Neo4j 5, Docker
+
+## Cấu trúc thư mục đề xuất
+nosql-chuong24/
+├── README.md              # giới thiệu đề tài, cách chạy demo
+├── bao-cao/               # file Word, PDF
+├── slides/
+├── demo/
+│   ├── docker-compose.yml
+│   ├── mongodb/           # demo1.js, demo2-commands.md
+│   └── neo4j/             # demo3.cypher
+└── anh-demo/              # ảnh chụp màn hình
