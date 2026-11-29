@@ -13,7 +13,17 @@
 - `bao-cao/`: báo cáo (Word và PDF)
 - `demo/`: mã và lệnh demo (MongoDB, Neo4j)
 - `anh-demo/`: ảnh chụp màn hình kết quả demo
-
+```text
+nosql-chuong24/
+├── README.md                 # giới thiệu đề tài, cách chạy demo
+├── bao-cao/                  # file Word, PDF
+├── slides/                   # slide thuyết trình
+├── demo/
+│   ├── docker-compose.yml
+│   ├── mongodb/              # demo1.js, demo2.md
+│   └── neo4j/                # demo3.cypher
+└── anh-demo/                 # ảnh chụp màn hình kết quả demo
+```
 ## Cách chạy demo
 Yêu cầu: Docker Desktop.
 
@@ -28,4 +38,3 @@ Yêu cầu: Docker Desktop.
 ## Công nghệ
 MongoDB 7, Neo4j 5, Docker
 
-## Cấu trúc thư mục đề xuất
