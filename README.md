@@ -17,7 +17,6 @@
 nosql-chuong24/
 ├── README.md                 # giới thiệu đề tài, cách chạy demo
 ├── bao-cao/                  # file Word, PDF
-├── slides/                   # slide thuyết trình
 ├── demo/
 │   ├── docker-compose.yml
 │   ├── mongodb/              # demo1.js, demo2.md
