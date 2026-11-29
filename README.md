@@ -5,7 +5,7 @@
 ## Thành viên
 | Họ tên | MSSV | Phần phụ trách |
 |---|---|---|
-| Vũ Phương Anh | N25DCAT100 | Chương 1, 2, 4, kết luận |
+| Vũ Phương Anh | N25DCAT006 | Chương 1, 2, 4, kết luận |
 | Cao Vương Nhã Vy | N25DCAT062 | Chương 3, Demo MongoDB |
 | Thái Mỹ Quyên (Nhóm trưởng) | N25DCAT100 | Chương 5, 6, 7, Demo Neo4j |
 
