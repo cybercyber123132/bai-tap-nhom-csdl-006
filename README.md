@@ -11,9 +11,8 @@
 | **Thái Mỹ Quyên** *(Nhóm trưởng)* | `N25DCAT100` | **Phần 2** (NoSQL - Chương 24) | Đọc hiểu Chương 24 (*Fundamentals of Database Systems, 7th ed.*), viết báo cáo, làm slides và demo (MongoDB, Neo4j) |
 
 ## Nội dung
-* **`phan-1-erd-sql-server/`**: Chứa toàn bộ sản phẩm của Phần 1 (Sơ đồ ERD, file script SQL Server tạo CSDL/truy vấn dữ liệu, báo cáo giải thích và chuẩn hóa).
-* **`phan-2-nosql-chuong24/`**: Chứa toàn bộ sản phẩm của Phần 2 – Tìm hiểu các hệ CSDL NoSQL (Báo cáo Word/PDF, Slides thuyết trình, mã nguồn demo MongoDB/Neo4j và ảnh chụp kết quả).
-
+* **`phan-1-erd-sql-server/`**: Sơ đồ ERD, file script SQL Server tạo CSDL/truy vấn dữ liệu, báo cáo giải thích và chuẩn hóa.
+* **`phan-2-nosql-chuong24/demo/`**: Báo cáo Chương 24 (Word/PDF), Slides thuyết trình, mã nguồn demo MongoDB/Neo4j và ảnh chụp kết quả.
 
 ## Cấu trúc repo
 ```text
