@@ -14,16 +14,18 @@
 - [`phan-2-nosql-chuong24/`](phan-2-nosql-chuong24): báo cáo, ảnh demo và demo chương 24 (các hệ NoSQL)
   
 ## Cấu trúc repo
+```
 bai-tap-nhom-csdl/
-├── README.md                      # tổng quan cả nhóm, thành viên
-├── phan-1-erd-sql-server/         # Nhã Vy, Phương Anh
+├── README.md                      
+├── phan-1-erd-sql-server/  
 │   ├── README.md
-│   ├── erd/                       # ảnh ERD, file vẽ
-│   ├── sql/                       # tạo bảng, thêm dữ liệu, truy vấn, chuẩn hóa
+│   ├── erd/  
+│   ├── sql/
 │   └── bao-cao/
-└── phan-2-nosql-chuong24/         # Mỹ Quyên
+└── phan-2-nosql-chuong24/
     ├── README.md
-    ├── bao-cao/                   # Word
+    ├── bao-cao/
     ├── slides/
     ├── demo/
     └── anh-demo/
+```
