@@ -1,6 +1,6 @@
 # PHẦN 2 Tìm hiểu các hệ CSDL NoSQL (Chương 24 – Fundamentals of Database Systems, 7th ed.)
 
-**Phụ trách** Mỹ Quyên 
+**Phụ trách** Thái Mỹ Quyên 
 
 ## Nội dung
 - `bao-cao/`: báo cáo (Word và PDF)
