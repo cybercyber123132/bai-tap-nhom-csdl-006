@@ -2,24 +2,23 @@
 
 **Môn học:** CƠ SỞ DỮ LIỆU | **Giảng viên:** NGUYỄN THỊ TUYẾT HẢI | **Nhóm:** N25DCAT006 
 
-## Thành viên
-| Họ tên | MSSV | Phần phụ trách |
+## Thành viên & Phân công công việc
+| Họ và tên | MSSV | Phần phụ trách | Chi tiết công việc |
 |---|---|---|
-| Vũ Phương Anh | N25DCAT006 | Phần 1 (ERD, SQL Server) |
-| Cao Vương Nhã Vy | N25DCAT062 | Phần 1 (ERD, SQL Server) |
-| Thái Mỹ Quyên (Nhóm trưởng) | N25DCAT100 | Phần 2 (NoSQL, chương 24) |
+| **Cao Vương Nhã Vy** | `N25DCAT062` | **Phần 1** (ERD & SQL Server) | Chọn chủ đề, vẽ sơ đồ ERD, chuyển sang mô hình quan hệ |
+| **Vũ Phương Anh** | `N25DCAT006` | **Phần 1** (ERD & SQL Server) | Cài đặt trên SQL Server, thêm & truy vấn dữ liệu, chuẩn hóa mô hình |
+| **Thái Mỹ Quyên** *(Nhóm trưởng)* | `N25DCAT100` | **Phần 2** (NoSQL - Chương 24) | Đọc hiểu Chương 24 (*Fundamentals of Database Systems, 7th ed.*), viết báo cáo, làm slides và demo (MongoDB, Neo4j) |
 
 ## Nội dung
-- [`phan-1-erd-sql-server/`](phan-1-erd-sql-server): vẽ ERD, chuyển sang mô hình quan hệ, cài đặt trên SQL Server, thêm và truy vấn dữ liệu, chuẩn hóa
-- [`phan-2-nosql-chuong24/`](phan-2-nosql-chuong24): báo cáo, ảnh demo và demo chương 24 (các hệ NoSQL)
+* **`phan-1-erd-sql-server/`**: Chứa toàn bộ sản phẩm của Phần 1 (Sơ đồ ERD, file script SQL Server tạo CSDL/truy vấn dữ liệu, báo cáo giải thích và chuẩn hóa).
+* **`phan-2-nosql-chuong24/`**: Chứa toàn bộ sản phẩm của Phần 2 – Tìm hiểu các hệ CSDL NoSQL (Báo cáo Word/PDF, Slides thuyết trình, mã nguồn demo MongoDB/Neo4j và ảnh chụp kết quả).
   
 ## Cấu trúc repo
-```
-bai-tap-nhom-csdl/
-├── README.md                      
-├── phan-1-erd-sql-server/  
+```text
+├── README.md
+├── phan-1-erd-sql-server/
 │   ├── README.md
-│   ├── erd/  
+│   ├── erd/
 │   ├── sql/
 │   └── bao-cao/
 └── phan-2-nosql-chuong24/
@@ -28,4 +27,3 @@ bai-tap-nhom-csdl/
     ├── slides/
     ├── demo/
     └── anh-demo/
-```
