@@ -24,7 +24,17 @@
 │   └── bao-cao/
 └── phan-2-nosql-chuong24/
     ├── README.md
-    ├── bao-cao/
-    ├── slides/
-    ├── demo/
-    └── anh-demo/
+├── phan-1-erd-sql-server/
+│   ├── README.md
+│   ├── erd/
+│   ├── sql/
+│   └── bao-cao/
+└── phan-2-nosql-chuong24/
+    └── demo/
+        ├── README.md
+        ├── bao-cao/
+        ├── slides/
+        ├── mongodb/
+        ├── neo4j/
+        ├── anh-demo/
+        └── docker-compose.yml
