@@ -1,39 +1,29 @@
-# Tìm hiểu các hệ CSDL NoSQL (Chương 24 – Fundamentals of Database Systems, 7th ed.)
+# Bài tập nhóm: Cơ sở dữ liệu
 
-**Môn học:** CƠ SỞ DỮ LIỆU | **Giảng viên:** NGUYỄN THỊ TUYẾT HẢI | **Nhóm:** 
+**Môn học:** CƠ SỞ DỮ LIỆU | **Giảng viên:** NGUYỄN THỊ TUYẾT HẢI | **Nhóm:** N25DCAT006 
 
 ## Thành viên
 | Họ tên | MSSV | Phần phụ trách |
 |---|---|---|
-| Vũ Phương Anh | N25DCAT006 | Chương 1, 2, 4, kết luận |
-| Cao Vương Nhã Vy | N25DCAT062 | Chương 3, Demo MongoDB |
-| Thái Mỹ Quyên (Nhóm trưởng) | N25DCAT100 | Chương 5, 6, 7, Demo Neo4j |
+| Vũ Phương Anh | N25DCAT006 | Phần 1 (ERD, SQL Server) |
+| Cao Vương Nhã Vy | N25DCAT062 | Phần 1 (ERD, SQL Server) |
+| Thái Mỹ Quyên (Nhóm trưởng) | N25DCAT100 | Phần 2 (NoSQL, chương 24) |
 
 ## Nội dung
-- `bao-cao/`: báo cáo (Word và PDF)
-- `demo/`: mã và lệnh demo (MongoDB, Neo4j)
-- `anh-demo/`: ảnh chụp màn hình kết quả demo
-```text
-nosql-chuong24/
-├── README.md                 # giới thiệu đề tài, cách chạy demo
-├── bao-cao/                  # file Word, PDF
-├── demo/
-│   ├── docker-compose.yml
-│   ├── mongodb/              # demo1.js, demo2.md
-│   └── neo4j/                # demo3.cypher
-└── anh-demo/                 # ảnh chụp màn hình kết quả demo
-```
-## Cách chạy demo
-Yêu cầu: Docker Desktop.
-
-1. `cd demo`
-2. `docker compose up -d`
-3. Thực hiện lần lượt:
-   - Demo 1 (MongoDB CRUD): xem `demo/mongodb/demo1.js`
-   - Demo 2 (replica set, CAP): xem `demo/mongodb/demo2.md`
-   - Demo 3 (Neo4j): xem `demo/neo4j/demo3.cypher`, mở `http://localhost:7474`
-     (tài khoản `neo4j` / mật khẩu `demo12345`)
-
-## Công nghệ
-MongoDB 7, Neo4j 5, Docker
-
+- [`phan-1-erd-sql-server/`](phan-1-erd-sql-server): vẽ ERD, chuyển sang mô hình quan hệ, cài đặt trên SQL Server, thêm và truy vấn dữ liệu, chuẩn hóa
+- [`phan-2-nosql-chuong24/`](phan-2-nosql-chuong24): báo cáo, ảnh demo và demo chương 24 (các hệ NoSQL)
+  
+## Cấu trúc repo
+bai-tap-nhom-csdl/
+├── README.md                      # tổng quan cả nhóm, thành viên
+├── phan-1-erd-sql-server/         # Nhã Vy, Phương Anh
+│   ├── README.md
+│   ├── erd/                       # ảnh ERD, file vẽ
+│   ├── sql/                       # tạo bảng, thêm dữ liệu, truy vấn, chuẩn hóa
+│   └── bao-cao/
+└── phan-2-nosql-chuong24/         # Mỹ Quyên
+    ├── README.md
+    ├── bao-cao/                   # Word
+    ├── slides/
+    ├── demo/
+    └── anh-demo/
